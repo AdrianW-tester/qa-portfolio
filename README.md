@@ -1,17 +1,36 @@
-Specification
-The software is to be developed to enable a call centre to be able to provide a quote for motor
-insurance over the telephone and then send a printed quote out to a customer if required.
-The screen layout is shown below:
-The input fields for Date of Birth, Year first registered, Valuation, Estimated annual mileage and
-Claim in last 5 years are validated. The Registration number field must not be blank.
-The File menu has the menu options Open, Close, Print Quote and Exit.
-The file is saved as a .txt file and is opened as Append so that if the file does not exist it will be
-created otherwise records will be added at the end of the existing file. All the fields for a record are
-separated by a comma and the last field in the record is saved with a newline character. The Engine
-cc field is saved with the class letter only ie A, B, C, D or E. The file is to be used as an import file to a
-spreadsheet application.
-The Save Quote button prompts to ask the user if they want to print the quote. If the response is Yes
-the quote is printed and then the quote record is saved to the file otherwise the quote is not printed
-and the quote record is saved to the file. All the fields on the screen are cleared and the Annual
-Premium and Monthly Premium fields are removed from the screen.
-Annual
+# Hi, I'm Adrian Wasko
+
+## About Me
+
+My journey into QA began organically during my work in e-commerce. 
+I was brought into a development team as a tester due to my direct 
+customer contact and hands-on experience managing an online store 
+and because I naturally noticed and reported bugs to developers from 
+the very beginning.
+
+This sparked my interest in QA. What started as personal curiosity 
+quickly became a professional goal. The more I learned, the more I 
+realised this is the career I want to pursue. I attended a QA bootcamp (GoIT) to get hands-on experience with testing tools and workflows, earned my ISTQB Foundation Level certification, and I am now actively building my skills through practical testing projects.
+
+## Certifications & Training
+
+| Year | Certification |
+|------|--------------|
+| 2024 | ISTQB Certified Tester - Foundation Level |
+| 2024 | QA Training - GoIT (manual testing, Jira, TestRail, test case design, defect reporting, requirements analysis) |
+| 2025 | SQL Intermediate - SoloLearn |
+
+## Skills
+
+- **Testing:** Manual Testing, Test Case Design, Bug Reporting,
+Requirements Analysis, Use Case Testing, Exploratory Testing,
+State Transition Testing, Decision Table Testing,
+Equivalence Partitioning, Boundary Value Analysis
+- **Tools:** Jira, TestRail, Chrome DevTools, Excel, SQL, Gherkin
+- **Currently learning:** API Testing
+
+## Portfolio Projects
+
+| Project | Description | Tools |
+|---------|-------------|-------|
+| [Level 3 Software testing (7540-043) - City & Guilds](Insurance-premium-calculator) | Manual testing of an insurance premium calculator | Excel, Jira |
