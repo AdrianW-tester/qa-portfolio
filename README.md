@@ -25,12 +25,14 @@ realised this is the career I want to pursue. I attended a QA bootcamp (GoIT) to
 - **Testing:** Manual Testing, Test Case Design, Bug Reporting,
 Requirements Analysis, Use Case Testing, Exploratory Testing,
 State Transition Testing, Decision Table Testing,
-Equivalence Partitioning, Boundary Value Analysis
-- **Tools:** Jira, TestRail, Chrome DevTools, Excel, SQL, Gherkin
-- **Currently learning:** API Testing
+Equivalence Partitioning, Boundary Value Analysis,
+API Testing, Test Planning, BDD (Gherkin scenarios)
+- **Tools:** Jira, TestRail, Chrome DevTools, Excel, SQL, Gherkin, Postman
+- **Currently learning:** Postman test scripting
 
 ## Portfolio Projects
 
 | Project | Description | Tools |
 |---------|-------------|-------|
 | [Level 3 Software testing (7540-043) - City & Guilds](Insurance-premium-calculator) | Manual testing of an insurance premium calculator | Excel, Jira |
+| [Restful-booker API Testing](Restful-booker-API-testing) | API testing of a public hotel booking service: test plan, test cases, Gherkin scenarios, execution report | Postman, Gherkin, Markdown |
